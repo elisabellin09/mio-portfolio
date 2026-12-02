@@ -17,13 +17,18 @@ def musei():
 def ristoranti():
     return render_template("ristoranti.html")
 
+@app.route("/alberghi")
+def alberghi():
+    return render_template("alberghi.html")
+
 @app.route("/citta")
 def selezione_citta():
     return render_template("selezione_citta.html")
 
 @app.route("/paesi")
 def selezione_paesi():
-    return render_template("selezione_paesi.html")
+    scelta_paesi= ["italia","spagna","francia"]
+    return render_template("selezione_paesi.html", paesi = scelta_paesi)
 
 @app.route("/")
 def index():

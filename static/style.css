@@ -1,15 +1,15 @@
 
 
 body{
-    background-color:rgb(94, 223, 246);
+    background-color:rgb(130, 207, 221);
     text-align: center;
-    color:rgb(230, 150, 1);
+    color:rgb(12, 12, 22);
     margin:3px;
     font-family:URW Chancery L, cursive;
 }
 
 .titolo{
-   color:rgb(0, 192, 226);
+   color:rgb(130, 207, 221);
    background-color:aliceblue;
    text-transform:uppercase;
    text-align: center;
@@ -40,7 +40,7 @@ body{
 }
 
 .input{
-    color:rgb(0, 192, 226);
+    color:rgb(130, 207, 221);
     font-size:larger;
     background-color: aliceblue;
     border:0.5em solid rgb(230, 150, 1);
@@ -57,8 +57,8 @@ body{
     right:13%;/*distanza dalla destra*/
     top:53%;
     transform:translateY(-50%);/*centra l'elemento*/
-    height:600px;
-    width:600px;
+    height:700px;
+    width:700px;
     border-radius:50%;
     object-fit:cover;
 }

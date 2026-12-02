@@ -13,8 +13,8 @@
     <div class="titolo">Dove vuoi andare?</div>
     <p>Seleziona una delle due opzioni per iniziare la tua avventura!</p>
     <ul>
-        <li><a href="{{url_for('paesi')}}">Paesi</a></li>
-        <li><a href="{{url_for('citta')}}">Città</a></li>
+        <li><a href="{{url_for('selezione_paesi')}}">Paesi</a></li>
+        <li><a href="{{url_for('selezione_citta')}}">Città</a></li>
     </ul>
     </div>
     <div class="liste">
@@ -24,6 +24,7 @@
         <li><a href="{{url_for('eventi')}}">Eventi</a></li>
         <li><a href="{{url_for('musei')}}">Musei</a></li>
         <li><a href="{{url_for('ristoranti')}}">Ristoranti</a></li>
+        <li><a href="{{url_for('alberghi')}}">Alberghi</a></li>
     </ul>
     </div>
     <div class="pagina">
@@ -36,7 +37,6 @@
     </div>
     </div>
     <img class="immagine" src="{{url_for('static', filename='viaggi.avif')}}" alt="viaggi">
-
     <div>
         {%block contenuto%}{%endblock%}
     </div>
