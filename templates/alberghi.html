@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block contenuto %}
+<div class="liste">
+<h2>Diversi alberghi in zona:</h2>
+</div>
+<ul>
+{% for k in alberghi %}
+    <li>{{ k }}</li>  
+{% endfor %}
+</ul>
+{% endblock %}

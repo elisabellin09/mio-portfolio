@@ -1,29 +1,30 @@
 from flask import Flask, render_template
 app= Flask(__name__)
 
-@app.route("/home")
-def homepage():
-    return "home"
-
 @app.route("/eventi")
 def eventi():
-    return render_template("eventi.html")
+    scelta_eventi= ["evento1","evento2","evento3"]
+    return render_template("eventi.html", eventi = scelta_eventi)
 
 @app.route("/musei")
 def musei():
-    return render_template("musei.html")
+    scelta_musei= ["museo1","museo2","museo3"]
+    return render_template("musei.html", musei = scelta_musei)
 
 @app.route("/ristoranti")
 def ristoranti():
-    return render_template("ristoranti.html")
+    scelta_ristoranti= ["ristorante1","ristorante2","ristorante3"]
+    return render_template("ristoranti.html", ristoranti = scelta_ristoranti)
 
 @app.route("/alberghi")
 def alberghi():
-    return render_template("alberghi.html")
+    scelta_alberghi= ["albergo1","albergo2","albergo3"]
+    return render_template("alberghi.html", alberghi = scelta_alberghi)
 
 @app.route("/citta")
 def selezione_citta():
-    return render_template("selezione_citta.html")
+    scelta_citta= ["roma","milano","napoli"]
+    return render_template("selezione_citta.html", citta = scelta_citta)
 
 @app.route("/paesi")
 def selezione_paesi():
