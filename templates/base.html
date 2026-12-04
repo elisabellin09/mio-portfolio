@@ -10,36 +10,33 @@
     <h1>Let's Travel!</h1>
     </div>
     <div class="contenitore">
-    <div class="sinistra">
-    <div class="liste">
-    <div class="titolo">Dove vuoi andare?</div>
-    <p>Seleziona una delle due opzioni per iniziare la tua avventura!</p>
-    <ul>
-        <li><a href="{{url_for('selezione_paesi')}}">Paesi</a></li>
-        <li><a href="{{url_for('selezione_citta')}}">Città</a></li>
-    </ul>
-    </div>
-    <div class="liste">
-    <div class="titolo">Cosa vuoi fare?</div>
-    <p>Scopri tutte le migliori attività dovunque vuoi!</p>
-    <ul>
-        <li><a href="{{url_for('eventi')}}">Eventi</a></li>
-        <li><a href="{{url_for('musei')}}">Musei</a></li>
-        <li><a href="{{url_for('ristoranti')}}">Ristoranti</a></li>
-        <li><a href="{{url_for('alberghi')}}">Alberghi</a></li>
-    </ul>
-    </div>
-    <div class="pagina">
-    <div class="input">
-    <label for="domanda">Se hai già le idee chiare, inserisci la tua destinazione:</label>
-    <input type="text" id="domanda" name="domanda">
-    
-    <button id="button-invia">Invia</button>
-    <button>Annulla</button>
-    </div>
-    </div>
-    <div class="destra">
-    {%block contenuto%}{%endblock%}
+        <div class="sinistra">
+            <div class="liste">
+                <div class="titolo">Dove vuoi andare?</div>
+                <p>Seleziona una delle due opzioni per iniziare la tua avventura!</p>
+                <ul>
+                    <li><a href="{{url_for('selezione_paesi')}}">Paesi</a></li>
+                    <li><a href="{{url_for('selezione_citta')}}">Città</a></li>
+                </ul>
+            </div>
+            <div class="liste">
+                <div class="titolo">Cosa vuoi fare?</div>
+                <p>Scopri tutte le migliori attività dovunque vuoi!</p>
+                <ul>
+                    <li><a href="{{url_for('eventi')}}">Eventi</a></li>
+                    <li><a href="{{url_for('musei')}}">Musei</a></li>
+                    <li><a href="{{url_for('ristoranti')}}">Ristoranti</a></li>
+                    <li><a href="{{url_for('alberghi')}}">Alberghi</a></li>
+                </ul>
+            </div>
+            <div class="input">
+                <label for="domanda">Se hai già le idee chiare, inserisci la tua destinazione:</label>
+                <input type="text" id="domanda" name="domanda">
+                <button id="button-invia">Invia</button>
+                <button>Annulla</button>
+        </div>
+        <div class="destra">
+        {%block contenuto%}{%endblock%}
     </div>
  </body>
 </html>
