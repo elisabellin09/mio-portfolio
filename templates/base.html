@@ -5,10 +5,12 @@
         <link rel="stylesheet" href="{{url_for('static',filename='style.css')}}">
     </head>
  <body>
+    
     <div class="titolo">
     <h1>Let's Travel!</h1>
     </div>
-      
+    <div class="contenitore">
+    <div class="sinistra">
     <div class="liste">
     <div class="titolo">Dove vuoi andare?</div>
     <p>Seleziona una delle due opzioni per iniziare la tua avventura!</p>
@@ -35,11 +37,9 @@
     <button id="button-invia">Invia</button>
     <button>Annulla</button>
     </div>
-    {%block contenuto%}
     </div>
-    <img class="immagine" src="{{url_for('static', filename='viaggi.avif')}}" alt="viaggi">
-    <div>
-    {%endblock%}
+    <div class="destra">
+    {%block contenuto%}{%endblock%}
     </div>
  </body>
 </html>

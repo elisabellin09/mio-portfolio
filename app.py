@@ -1,5 +1,9 @@
-from flask import Flask, render_template
+from flask import Flask, render_template, url_for
 app= Flask(__name__)
+
+@app.route("/")
+def home():
+    return render_template("homepage.html")
 
 @app.route("/eventi")
 def eventi():
@@ -30,10 +34,6 @@ def selezione_citta():
 def selezione_paesi():
     scelta_paesi= ["italia","spagna","francia"]
     return render_template("selezione_paesi.html", paesi = scelta_paesi)
-
-@app.route("/")
-def index():
-    return render_template("index.html")
 
 if __name__ == "__main__":
     app.run(debug=True)
