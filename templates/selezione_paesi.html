@@ -1,15 +1,15 @@
 {% extends "base.html" %}
 {% block contenuto %}
 <div>
-<div class="titolo">
-<h2>Scegli il Paese</h2>
-</div>
-<div class="liste">
-<ul>
-{% for k in paesi %}
-    <li>{{ k }}</li>  
-{% endfor %}
-</ul>
-</div>
+    <div class="titolo">
+    <h1>Scegli il Paese</h1>
+    </div>
+    <div class="liste">
+    <ul>
+    {% for k in paesi %}
+        <li>{{ k }}</li>  
+    {% endfor %}
+    </ul>
+    </div>
 </div>
 {% endblock %}

@@ -3,7 +3,7 @@
 body{
     background-image:url(background.jpg);
     background-size:cover;
-    background-position:center-bottom;
+    background-position:center bottom;
     background-repeat:no-repeat;
     text-align: center;
     margin:3px;
@@ -12,7 +12,7 @@ body{
 
 .titolo{
    color:rgb(130, 207, 221);
-   background-color:aliceblue;
+   background-color:rgb(28, 31, 54);
    text-transform:uppercase;
    text-align: center;
    padding: 15px;
@@ -25,6 +25,7 @@ body{
 .liste{
     background-color: aliceblue;
     text-align: left;
+    color:rgb(28, 31, 54);
     border-radius: 20px;
     border: 0.5em solid rgb(255, 166, 0);
     font-size: larger;
@@ -70,8 +71,32 @@ body{
 }
 
 .immagine{
-    height: 600px;
-    width: 600px;
+    height: 700px;
+    width: 700px;
     border-radius: 50%;
     object-fit: cover;
+}
+
+.liste2{
+    background-color: aliceblue;
+    text-align: left;
+    color:rgb(28, 31, 54);
+    border-radius: 20px;
+    border: 0.5em solid rgb(255, 166, 0);
+    font-size: larger;
+    font-weight: 700;
+    padding: 15px;
+    block-size: 50%;
+}
+
+.titolo2{
+   color:rgb(130, 207, 221);
+   background-color:rgb(28, 31, 54);
+   text-transform:uppercase;
+   text-align: center;
+   padding: 15px;
+   font-size: large;
+   font-weight: bold;
+   font-family: Impact,fantasy;
+   block-size: 50%;
 }

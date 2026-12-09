@@ -1,11 +1,15 @@
 {% extends "base.html" %}
 {% block contenuto %}
-<div class="liste">
-    <h2>Diversi musei in zona:</h2>
+<div>
+    <div class="titolo">
+        <h1>Diversi musei in zona:</h1>
+    </div>
+    <div class="liste">
+    <ul>
+    {% for k in musei %}
+        <li>{{ k }}</li>  
+    {% endfor %}
+    </ul>
+    </div>
 </div>
-<ul>
-{% for k in musei %}
-    <li>{{ k }}</li>  
-{% endfor %}
-</ul>
 {% endblock %}
