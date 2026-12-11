@@ -1,15 +1,27 @@
 {% extends "base.html" %}
 {% block contenuto %}
 <div>
-    <div class="titolo">
+    <div class="titolo2">
     <h1>Scegli il Paese</h1>
     </div>
-    <div class="liste">
-    <ul>
-    {% for k in paesi %}
-        <li>{{ k }}</li>  
-    {% endfor %}
-    </ul>
+    <div class="contenitore2">
+        <div class="sinistra2">
+            <div class="liste2">
+                <ul>
+                {% for k in paesi %}
+                    <li>{{ k }}</li>  
+                {% endfor %}
+                </ul>
+            </div>
+        </div>
+        <div class="destra2">
+            <img class="immagine_paesi" src="{{url_for('static', filename='spain.avif')}}" alt="Spagna">
+            <img class="immagine_paesi" src="{{url_for('static', filename='')}}" alt="">
+        </div>
+        <div class="sotto2">
+            <img class="immagine_paesi" src="{{url_for('static', filename='')}}" alt="">
+            <img class="immagine_paesi" src="{{url_for('static', filename='')}}" alt="">
+        </div>
     </div>
 </div>
 {% endblock %}
