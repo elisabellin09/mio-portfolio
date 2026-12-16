@@ -1,15 +1,23 @@
 {% extends "base.html" %}
 {% block contenuto %}
 <div>
-    <div class="titolo2">
-    <h1>Scegli il Paese</h1>
-    </div>
     <div class="contenitore2">
+        <div class="titolo2">
+            <h1>Scegli il Paese</h1>
+            {% if paese_scelto %}
+             <li><a href="{{url_for('scelta')}}">scelta</a></li>
+            {% endif %}
+        </div>
+    
         <div class="sinistra2">
             <div class="liste2">
                 <ul>
                 {% for k in paesi %}
-                    <li>{{ k }}</li>  
+                    <li>{{ k }}</li>
+                    <li><a href="{{ url_for('selezione_paesi', paese_scelto=k) }}">
+                         {{ k | capitalize}}
+                        </a>
+                    </li>  
                 {% endfor %}
                 </ul>
             </div>

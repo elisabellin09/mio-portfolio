@@ -58,7 +58,7 @@ body{
 }
 
 .sinistra2{
-    width: 30%;
+    width: fit-content;
     display: flex;
     flex-direction: column;
     gap: 15px; /* Spazio tra i box */
@@ -66,7 +66,7 @@ body{
 }
 
 .destra{
-    width: 55%;
+    width: fit-content;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -94,7 +94,7 @@ body{
 .contenitore2{
     display: flex;
     justify-content: space-between;
-    align-items: center;
+    align-items: right;
     padding: 20px;
 }
 
@@ -131,8 +131,8 @@ body{
 }
 
 .immagine_paesi{
-    height: 300px;
-    width: 300px;
+    height: 100px;
+    width: 100px;
     border-radius:20px;
     object-fit: cover;
 }
