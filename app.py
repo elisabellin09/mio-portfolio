@@ -33,7 +33,8 @@ def selezione_citta():
 @app.route("/paesi")
 @app.route("/paesi/<paese_scelto>")
 def selezione_paesi(paese_scelto=None):
-    return render_template("selezione_paesi.html",  paese_scelto=paese_scelto)
+    lista_paesi=["italia","spagna","francia"]
+    return render_template("selezione_paesi.html",paesi=lista_paesi,  paese_scelto=paese_scelto)
 
 if __name__ == "__main__":
     app.run(debug=True)

@@ -5,7 +5,7 @@
         <div class="titolo2">
             <h1>Scegli il Paese</h1>
             {% if paese_scelto %}
-             <li><a href="{{url_for('scelta')}}">scelta</a></li>
+             <p><a href="{{url_for('scelta')}}">scelta</a></p>
             {% endif %}
         </div>
     
@@ -22,6 +22,7 @@
                 </ul>
             </div>
         </div>
+        <div class="blocco_immagini">
         <div class="destra2">
             <img class="immagine_paesi" src="{{url_for('static', filename='spain.avif')}}" alt="Spagna">
             <img class="immagine_paesi" src="{{url_for('static', filename='')}}" alt="">
@@ -29,6 +30,7 @@
         <div class="sotto2">
             <img class="immagine_paesi" src="{{url_for('static', filename='')}}" alt="">
             <img class="immagine_paesi" src="{{url_for('static', filename='')}}" alt="">
+        </div>
         </div>
     </div>
 </div>
